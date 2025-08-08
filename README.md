@@ -27,6 +27,17 @@ git commit -m "Added scraping example with Claude"
 
 Repeat steps 2–4 each time you add a new journal entry.
 
+## Sharing a Private Repo
+
+Make sure your repo is private and shared with the instructor.
+- When you create your repo from the template, set the visibility to Private.
+- Then, add the instructor and GSI as collaborators so we can view your progress and grade your final submission.
+
+To add a collaborator:
+	1.	Go to your repo on GitHub.
+	2.	Click Settings → Collaborators and teams.
+	3.	Click Add people, then enter our GitHub usernames.
+
 ## 📁 Folder Structure
 
 ```

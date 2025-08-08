@@ -1,0 +1,18 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.ipynb_checkpoints
+
+# macOS junk
+.DS_Store
+
+# VSCode / IDE folders
+.vscode/
+.idea/
+
+# Jupyter Notebook runtime
+*.nbconvert.ipynb
+
+# Backup files
+*~
+*.bak

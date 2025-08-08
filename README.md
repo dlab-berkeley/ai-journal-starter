@@ -47,7 +47,7 @@ journal/
 ...
 ```
 
-## ✅ What to include in each entry
+## What to include in each entry
 
 Each file should include:
 

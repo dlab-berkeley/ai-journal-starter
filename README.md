@@ -5,19 +5,21 @@ This repo is your personal journal to document your use of LLMs (ChatGPT, Claude
 Use it to track prompts, output, bugs, and your reflections for at least **8 examples**. Each entry goes in the `journal/` folder as a separate Markdown file.
 
 ## Using this repo
+  
+1. Clone your repository to your local machine
 
-1. Create a new entry inside the journal/ folder. Use the sample format in journal/example.md as a guide.
+2. Create a new entry inside the journal/ folder. Use the sample format in journal/example.md as a guide.
 
-2. Stage and commit your work. For instance: 
+3. Stage and commit your work. For instance: 
 ```
 git add journal/entry01_scraping.md
 git commit -m "Added scraping example with Claude"
 ```
 
-3. Push your changes to GitHub:
+4. Push your changes to GitHub:
 `git push`
 
-Repeat these steps each time you add a new journal entry.
+Repeat steps 2-4 each time you add a new journal entry.
 
 ## 📁 Folder Structure
 
